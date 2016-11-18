@@ -2,7 +2,7 @@
 ---------------------
 ### Aluno: Leonardo Peres de Souza
 ### Orientador: Prof. Me Ângelo Gonçalves da Luz
-### e-mail: leonardo.p.souza1994@gmail.com
+### e-mail: leonardo.p.desouza1994@gmail.com
 -----------------------
 ## Título
 ### Agro Empresarial - Sistema de gerenciamento 
