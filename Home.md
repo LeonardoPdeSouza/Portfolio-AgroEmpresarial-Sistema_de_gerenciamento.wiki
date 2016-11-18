@@ -1,47 +1,50 @@
-# Agro Empresarial - Sistema de Gerenciamento 
+![logo](http://187.7.106.14:7963/uploads/Leonardo/tcc-leonardo/24dfd3e63a/logo.jpg)
+---------------------
+### Aluno: Leonardo Peres de Souza
+### Orientador: Prof. Me Ângelo Gonçalves da Luz
+### e-mail: leonardo.p.souza1994@gmail.com
+-----------------------
+## Título
+### Agro Empresarial - Sistema de gerenciamento 
+-----------------------------
+## TCC 1
 
-### Projeto encontra-se disponível para baixar em [dropbox](https://www.dropbox.com/sh/f9chz4n4q232gw1/AACImBcW5PXQ-hkVaMzgzI4La?dl=0) junto com o banco de dados.
-
-Para disponibilizar o sistema para o banca de TCC foi criada uma maquina virtual onde contará com todos os software necessários para execução do sistema.
-
-### Software Utilizados:
-* JDK para executar a aplicação Java.
-* Adobe Reader para visualização de PDF (relatórios).
-* XAMPP para inicializar o MySQL.
-
-### Executar aplicação
-Tendo esses software já é possível executar aplicação.
-
-Para executar o sistema inicialmente deve-se abrir o Xampp Control e iniciar o MySQL e Apache para o sistema acessar o base de dados.
+### Proposta / Relatório 
+* [Proposta](https://www.dropbox.com/s/utwr0aar39e4pkx/Proposta%20TCC.pdf?dl=0).
 
 
+* [Relatório Final](https://www.dropbox.com/s/ojkbw4ue07j39su/Relat%20Final.pdf?dl=0).
 
-Para abrir aplicação que se encontra na **área de trabalho** (desktop) basta dar 2 cliques e aguardar a tela de *login*.
+----------------------------
 
+## TCC 2 
 
-### Usuários:
-**Administrador: (acesso total)**
+### Disponibilidade do Sistema
+* [Disponibilidade do Sistema](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/DisponibilidadeDoSistema).
 
-login: Leonardo
+### Modificações no Projeto
 
-senha: 123
+* [Modificações no Sistema - 1º Banca](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Modificacoes_Projeto).
 
+* [Modificações no Sistema - 2º Banca](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Modificacoes_projeto_banca2).
 
-**Atendente (acesso limitado - Ações do menu principal)**
+* [Modificações no Sistema - 3º Banca - FINAL](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Modificacoes_projeto_banca3).
 
-login: Fernando
+* [Planejamento e Correções](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Planejamento).
 
-senha: 123
+* [Planejamento Futuros](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/planejamento_Futuros).
 
-
-### Possíveis Erro
-Aplicação não carrega. Para corrigir esse erro o projeto tem que estar dentro do diretórios "C:\Users\Leonardo P Souza".
-
-Ao iniciar o sistema pela **maquina virtual** é possível que algumas telas fiquem cortadas ou ate mesmo desalinhada. Para uma possível solução é recomendado usar a maquina virtual em tela cheia(full screen).
-
-Erros ao emitir notas fiscais ou gerar relatórios. Para solucionar esses problemas preciso ter o diretório "C:\Users\Leonardo P Souza\Desktop\Relat" onde são salvos os relatórios do sistema . 
+* [Modificações no Diagramas](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Diagramas).
 
 
-### Observações:
-Nos gráficos e relatórios caso tragam suas pesquisas vazias (muito comum em pesquisas avançadas e gráficos de comparação) é por que não foi possível achar dados para pesquisa, ou seja, não existe um valor para essa consulta.
-Para essas consultas recomendo que pesquisam por esses período (setembro e outubro de 2014 e setembro, outubro e novembro de 2015).
+### Documentação
+
+* [Documentação](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/documentacao).
+
+### Artigo
+
+* [Artigo](https://www.dropbox.com/s/qc971vxa2sd8lqd/main.pdf?dl=0).
+
+### Cronograma
+
+* [Cronograma](http://187.7.106.14:7963/Leonardo/tcc-leonardo/wikis/Cronograma).
